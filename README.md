@@ -2,7 +2,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://github.com/ddocci/github-portfolio/blob/main/images/upload.png"/>
   <img src="https://img.shields.io/badge/FastAPI-0.100+-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/YOLOv8-Ultralytics-00FFFF?style=for-the-badge"/>
@@ -78,7 +77,7 @@
 * **성능 최적화**: 프론트엔드 로직 개선을 통해 불필요한 서버 요청을 제거하여 **전체 성능을 67% 향상**시켰습니다.
 
 ### 3. 랜덤 캡처 기반 이미지 관리
-![업로드 화면](/images/upload.png)
+![업로드 화면]<img src="https://github.com/ddocci/github-portfolio/blob/main/images/upload.png"/>
 * **지속성 확보 시스템**: 시간대별 랜덤 추출 이미지를 활용하여 작업자의 지속적인 안전 수칙 준수를 유도합니다.
 * **타임라인 UI**: 07:00~17:00까지의 데이터를 그리드 형태로 배치하여 현장 상황을 한눈에 파악합니다.
 * **백그라운드 AI 분석**: 다수의 이미지를 FastAPI 서버로 전송하여 YOLOv8 기반의 실시간 객체 탐지를 수행합니다.
